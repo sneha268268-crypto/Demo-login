@@ -1,0 +1,78 @@
+*{
+  margin:0 ;
+  padding: 0px;
+  box-sizing: border-box;
+ 
+}
+body{
+  background-color: lightgray;
+  height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: Center;
+}
+.container{
+  height: 400px;
+  width:90%;
+  background-color: white;
+  display: flex;
+  padding: 20px;
+  
+ flex-direction: column;
+ gap: 20px;
+ border-radius: 10px;
+  
+}
+.login{
+
+  
+  
+  display: flex;
+  justify-content: center;
+}
+.username{
+  height: 40px;
+  width: 280px;
+  border-radius: 4px;
+  padding: 10px;
+  border: 1px solid lightgray;
+
+}
+.password{
+  height: 40px;
+  width: 280px;
+  border-radius: 4px;
+  padding: 10px;
+  border: 1px solid lightgray;
+  
+}
+.main-login{
+  height: 40px;
+  width: 280px;
+  background-color: royalblue;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  justify-content: center;
+  align-items: center;
+  
+  
+}
+.demo{
+  height: 80px;
+  width: 280px;
+  background-color: aliceblue;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+  
+}
+.submit{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  align-content: center;
+}
